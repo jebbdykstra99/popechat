@@ -6,14 +6,14 @@
   "files": {
     "factory.js": "92f1f39d16a17beb25e189e277fd66c118cbb9959db6de430db98d974e0e9915",
     "factory-featured.js": "0463e6f9614313a0e1aa78e1d81d41357188741f117394d5e97ff92550746292",
-    "factory-md.js": "b0aa4eafc7e8d5a72eb7cf068a8050ab4c0756f47fa957c16bd853423357c1c4",
+    "factory-md.js": "d1dbb193af36b0da7bca3322bc35d521bf7936126d4fe1826fee78a1a69a34e6",
     "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
     "styles.css": "7a2bc4708371ce1150fe6fe6a7507498b250fc091176442a82e19d1df1f14963",
-    "factory-shell.css": "164c25a7d74a1ead7af8ec678b1534f7bff46eec8bd031eb4a8a29b6ce4f05d0"
+    "factory-shell.css": "28d87f1c20f4d7e1c067b112c811344f247ca5a6c759603d5bf5da94ef28bd72"
   },
   "keepFiles": [
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-12-01T19:45:59Z"
+  "stampedAt": "2026-12-01T21:07:36Z"
 }
