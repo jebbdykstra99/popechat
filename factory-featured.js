@@ -1,9 +1,10 @@
-/* SubX factory-featured.js (subx-factory master). DO NOT EDIT IN A ROOM REPO.
- * Lazy add-on. factory.js loads it only when site.json has a "featured" block.
+/* SubX factory-featured.js (subx-factory v1.2.12, opt-in). DO NOT EDIT IN A ROOM REPO.
+ * Load before factory.js when site.json has a "featured" block:
+ *   <script src="factory-featured.js?v=N"></script>
  * 1. Pins new articles by the room's own stewards to the top of For You for a short window, with a Featured label.
- * 2. Adds an "Our articles" card next to the Porch, newest first.
- * 3. X-style Show more: feed posts show the first paragraph, the rest opens in place. A permalink (?p=) shows it all.
- * 4. Post images: alt text from the post, fixed aspect, lazy, https only.
+ * 2. Adds an Our articles card next to the Porch, newest first.
+ * 3. Post images: alt text from the post, fixed aspect, lazy, https only.
+ * The feed collapse control lives in factory-more.js (always on). This file does not add that control.
  * All user text goes in with textContent or setAttribute, never as markup. */
 (function(root) {
   'use strict';
@@ -65,10 +66,6 @@
   }
 
   function install(CORE) {
-    var expanded = {};
-    function deepId() {
-      try { return new URLSearchParams(location.search).get('p') || ''; } catch (e) { return ''; }
-    }
     function cfg() { return cfgOf(CORE.site); }
     function homeForYou() {
       if (CORE.currentNest || CORE.focusedTopicId) return false;
@@ -98,38 +95,6 @@
           pill.textContent = 'Featured';
           meta.appendChild(pill);
         }
-      }
-    }
-    function collapse(el) {
-      var deep = deepId();
-      var nodes = el.querySelectorAll('article.post[data-post-id]');
-      for (var i = 0; i < nodes.length; i++) {
-        var node = nodes[i];
-        var id = node.getAttribute('data-post-id');
-        var p = node.querySelector('.post-text');
-        if (!p || p.getAttribute('data-full') === '1' || node.querySelector('.post-more')) continue;
-        var full = p.textContent;
-        if (!isLong(full) || id === deep) continue;
-        var first = firstParagraph(full);
-        p.id = 'post-text-' + id.replace(/[^A-Za-z0-9_-]/g, '');
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'post-more';
-        btn.setAttribute('aria-controls', p.id);
-        (function(p, btn, id, full, first) {
-          function set(open) {
-            p.textContent = open ? full : first;
-            btn.textContent = open ? 'Show less' : 'Show more';
-            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-            if (open) expanded[id] = true; else delete expanded[id];
-          }
-          btn.addEventListener('click', function(e) {
-            e.stopPropagation();
-            set(btn.getAttribute('aria-expanded') !== 'true');
-          });
-          set(!!expanded[id]);
-        })(p, btn, id, full, first);
-        p.parentNode.insertBefore(btn, p.nextSibling);
       }
     }
     function images(el, posts) {
@@ -195,16 +160,44 @@
       });
     }
     function feat(el) {
+      if (!(CORE.site && CORE.site.featured)) return;
       var c = cfg();
       var posts = CORE.topLevelPosts ? CORE.topLevelPosts() : [];
       if (el) {
         if (homeForYou()) pin(el, c, posts);
         images(el, posts);
-        collapse(el);
       }
       porch(c, posts);
     }
     return { feat: feat };
+  }
+
+  function attach(CORE, hooks) {
+    var mo = null;
+    var busy = false;
+    function feedEl() { return document.getElementById('thoughts-feed'); }
+    function tick() {
+      if (busy) return;
+      busy = true;
+      if (mo) mo.disconnect();
+      try { hooks.feat(feedEl()); }
+      finally {
+        busy = false;
+        observe();
+      }
+    }
+    function observe() {
+      if (typeof MutationObserver !== 'function') return;
+      var targets = [feedEl(), document.getElementById('news-feed'), document.getElementById('news-page-list')];
+      mo = new MutationObserver(function() { tick(); });
+      for (var i = 0; i < targets.length; i++) {
+        if (targets[i]) mo.observe(targets[i], { childList: true });
+      }
+    }
+    function start() { observe(); tick(); }
+    if (typeof document === 'undefined') return;
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
   }
 
   var api = {
@@ -212,6 +205,14 @@
     isOurs: isOurs, isArticle: isArticle, ourArticles: ourArticles, featuredIds: featuredIds,
     safeImageUrl: safeImageUrl, titleOf: titleOf, permalink: permalink, install: install
   };
+  /* global module */
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) root.__subxFeat = install;
+  if (root) {
+    (root.__subxPlugins = root.__subxPlugins || []).push(function(core) {
+      var hooks = install(core);
+      attach(core, hooks);
+      return hooks;
+    });
+  }
 })(typeof window !== 'undefined' ? window : null);
