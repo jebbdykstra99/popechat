@@ -615,7 +615,7 @@
     }
   ],
   "stories": {
-    "enabled": true,
+    "enabled": false,
     "maxSeconds": 15,
     "maxBytes": 8000000
   },
