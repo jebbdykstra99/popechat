@@ -1,0 +1,139 @@
+{
+  "sourceCommit": "4ca4946bc29fe5143588d283b9d35656c45c1c00",
+  "note": "Pre-existing room_static_check findings. CI prints them as warnings and fails on any new finding, a stale shell pin, or the legal-bar lint.",
+  "counts": {
+    "copy": 10,
+    "site.json": 2,
+    "sitemap": 20
+  },
+  "findings": [
+    {
+      "code": "copy",
+      "msg": "articles/2026-10-13/what-the-vatican-has-said.html:74: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "articles/2026-10-13/what-the-vatican-has-said.html:92: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "poems.html:241: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "poems.html:78: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "poems.html:82: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "site.json:214: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "stories/peter-1-the-fisherman/index.html:129: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "stories/peter-1-the-fisherman/index.html:87: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "stories/peter-2-the-rock/index.html:97: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "copy",
+      "msg": "stories/peter-4-rome/index.html:106: en or em dash (or entity) in public copy"
+    },
+    {
+      "code": "site.json",
+      "msg": "$: missing required property features"
+    },
+    {
+      "code": "site.json",
+      "msg": "$: missing required property minAge"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: articles/2026-10-13/governing-while-recovering.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: articles/2026-10-13/lobectomy-adenocarcinoma-explained.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: articles/2026-10-13/resignation-and-canon-law-questions.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: articles/2026-10-13/what-the-vatican-has-said.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: documents.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: hymns.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: intentions.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: mass-reflection.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: meditation.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: morning-prayer.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: poems.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: rosary.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: stories/index.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: stories/peter-1-the-fisherman/index.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: stories/peter-2-the-rock/index.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: stories/peter-3-the-denial/index.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: stories/peter-4-rome/index.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: vespers.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: with-the-poor.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: word-of-the-day.html"
+    }
+  ]
+}
