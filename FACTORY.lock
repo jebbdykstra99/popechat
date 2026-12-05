@@ -5,18 +5,19 @@
   "siteId": "popechat",
   "files": {
     "factory.js": "158234498149f86390e9210d50f0225b054ad86fae88b8ebae941b0c511db1d5",
+    "factory-signin.js": "5c323160d788b75d14e63fb9d5abdbf02a0058c5cc3aa0f1f9fa3b39900c2b86",
     "factory-featured.js": "0463e6f9614313a0e1aa78e1d81d41357188741f117394d5e97ff92550746292",
     "factory-md.js": "fbbdb939b28c8d972446a48be87b4d5e28bf9e8ffc5b76e25d83e14365979102",
     "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
     "factory-discover.js": "540588892e2fd09d7d0b3de41677dd16b7b0d3be8ce612a472d0eb8d3f46d487",
     "rooms-directory.json": "b9c0499d320d8e3798c6c01b4daef3655eddebdd313306d8b4f418fe0f04dd69",
     "styles.css": "7a2bc4708371ce1150fe6fe6a7507498b250fc091176442a82e19d1df1f14963",
-    "factory-shell.css": "599d2494ae0b2530e4071c337390133c78fc5215e7fb9c2965f879b41bc631ca"
+    "factory-shell.css": "080fd6211b140d8653ac137ef9dcfbdd44e22f2e8e49ef6ff3912dd8cbb64ed7"
   },
   "keepFiles": [
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-12-05T22:51:51Z",
-  "sourceCommit": "460fee16872b43f2b0cc09047afaf781205951fd"
+  "stampedAt": "2026-12-05T23:26:35Z",
+  "sourceCommit": "b0b53388fce64d52500652154c49a6fb3c8a13cc"
 }
