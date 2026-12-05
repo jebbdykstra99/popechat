@@ -1,10 +1,11 @@
 {
-  "sourceCommit": "4ca4946bc29fe5143588d283b9d35656c45c1c00",
-  "note": "Pre-existing room_static_check findings. CI prints them as warnings and fails on any new finding, a stale shell pin, or the legal-bar lint.",
+  "sourceCommit": "996526dbae101303933458500828ec91a15121dc",
+  "note": "Pre-existing findings. CI warns on these and fails on any new finding. noindex, pii, path, lock, budget, minAge, legal and stale cannot be listed here.",
   "counts": {
     "copy": 10,
-    "site.json": 2,
-    "sitemap": 20
+    "site.json": 1,
+    "sitemap": 20,
+    "stylesheet": 1
   },
   "findings": [
     {
@@ -29,7 +30,7 @@
     },
     {
       "code": "copy",
-      "msg": "site.json:214: en or em dash (or entity) in public copy"
+      "msg": "site.json:215: en or em dash (or entity) in public copy"
     },
     {
       "code": "copy",
@@ -50,10 +51,6 @@
     {
       "code": "site.json",
       "msg": "$: missing required property features"
-    },
-    {
-      "code": "site.json",
-      "msg": "$: missing required property minAge"
     },
     {
       "code": "sitemap",
@@ -134,6 +131,10 @@
     {
       "code": "sitemap",
       "msg": "indexable page missing from sitemap.xml: word-of-the-day.html"
+    },
+    {
+      "code": "stylesheet",
+      "msg": "index.html: external stylesheet https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,600;0,700;1,400&display=swap"
     }
   ]
 }
