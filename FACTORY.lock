@@ -8,15 +8,15 @@
     "factory-featured.js": "0463e6f9614313a0e1aa78e1d81d41357188741f117394d5e97ff92550746292",
     "factory-md.js": "fbbdb939b28c8d972446a48be87b4d5e28bf9e8ffc5b76e25d83e14365979102",
     "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
-    "factory-discover.js": "13f27ef9a785fa4c18a2e87478bcae698e479d7139282ab691362dd898918820",
+    "factory-discover.js": "540588892e2fd09d7d0b3de41677dd16b7b0d3be8ce612a472d0eb8d3f46d487",
     "rooms-directory.json": "b9c0499d320d8e3798c6c01b4daef3655eddebdd313306d8b4f418fe0f04dd69",
     "styles.css": "7a2bc4708371ce1150fe6fe6a7507498b250fc091176442a82e19d1df1f14963",
-    "factory-shell.css": "fc6d75c430347e676e45c22420b8a7940f92477077d785f65480f96659dc0bb9"
+    "factory-shell.css": "6cff3e6162339506e3de55b1268877df332185e5a9fe2488d35be1e0679c4bfb"
   },
   "keepFiles": [
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-12-05T19:50:09Z",
-  "sourceCommit": "1868eed8fa5a01dac3480f53e583dd8f70b838e3"
+  "stampedAt": "2026-12-05T22:17:50Z",
+  "sourceCommit": "4ca4946bc29fe5143588d283b9d35656c45c1c00"
 }
