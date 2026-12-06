@@ -1,4 +1,5 @@
 {
+  "minAge": 18,
   "siteId": "popechat",
   "dms": true,
   "name": "popechat",
