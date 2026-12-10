@@ -1,0 +1,17 @@
+name: signin-check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  signin-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check factory-signin.js pin and strict guards
+        run: bash tools/signin_check.sh
