@@ -872,9 +872,20 @@ body.nav-collapsed .hamburger:hover { background: rgba(0,0,0,0.07); }
   border-bottom: 1px solid rgba(255,255,255,0.12);
 }
 
+/* Dec 11, 2026: the listen bar scrolls away (position:absolute) instead of staying fixed over the feed.
+   Reserve its height (3.4rem, the shell's own bar constant) above the three columns so nothing starts under it;
+   the sticky nav, tabs and rail still stop under the Beta banner once the bar has scrolled off. The id selector
+   outranks the shared shell rule that sets body padding to the measured fixed chrome. On phones the menu button
+   sits in the bar's reserved left gap, above the bar. */
+html[data-subx-shell]:has(#onetap-listen:not([hidden])) body {
+  padding-top: calc(var(--subx-top-chrome-h) + 3.4rem);
+}
+@media (max-width: 900px) {
+  html[data-subx-shell]:has(#onetap-listen:not([hidden])) #hamburger { z-index: 3950; }
+}
 /* One-tap listen bar: sits under the preview banner, above feed; never under the legal footer */
 .onetap-listen {
-  position: fixed;
+  position: absolute; /* scrolls away with the page (Dec 11, 2026): no fixed bar over the feed */
   top: 2.15rem;
   left: 0;
   right: 0;

@@ -10,12 +10,12 @@
     "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
     "factory-discover.js": "13f27ef9a785fa4c18a2e87478bcae698e479d7139282ab691362dd898918820",
     "rooms-directory.json": "b9c0499d320d8e3798c6c01b4daef3655eddebdd313306d8b4f418fe0f04dd69",
-    "styles.css": "7a2bc4708371ce1150fe6fe6a7507498b250fc091176442a82e19d1df1f14963",
-    "factory-shell.css": "e026daa2d4bb578bc1555dc10b22197811ebc777b2b2604692335e0a780fb0ce"
+    "styles.css": "e40bfec72d342e5a0fa3ac0a0b2e9cfaf3d1017cae87b983c16099fffb010210",
+    "factory-shell.css": "f4b3bfd367dd6944bd1838ecde7b391befe2788652548793e6c6ce8c7042038b"
   },
   "keepFiles": [
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-12-10T19:59:05Z"
+  "stampedAt": "2026-12-11T18:31:26Z"
 }
