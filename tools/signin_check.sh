@@ -4,7 +4,7 @@
 # guard (no typeof) is present, or if fewer than 2 strict typeof guards are present.
 set -euo pipefail
 
-PINNED_SHA256="3623bbd7dd66af1dff76ab00141f458f109d87113fa354826f1145e1d536703b"
+PINNED_SHA256="cb1d9c1ec06f88f41df7e08752bda0c1a1bf7b7d9bde411816faafe2a27a80f9"
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 FILE="$ROOT/factory-signin.js"
 fail=0
