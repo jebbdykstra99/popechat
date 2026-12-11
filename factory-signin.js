@@ -558,6 +558,11 @@
         err.classList.add('show');
         return;
       }
+      if (!name) {
+        err.textContent = 'Enter a display name.';
+        err.classList.add('show');
+        return;
+      }
       if (name && !host.nameOk(name)) {
         err.textContent = 'That display name is reserved.';
         err.classList.add('show');
