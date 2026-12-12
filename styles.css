@@ -1632,3 +1632,10 @@ body.legal-page {
 .news-page-list .our-articles li { border-top-color: var(--border); }
 .news-page-list .our-articles a { color: var(--text); }
 .news-page-list .our-articles-meta { color: var(--text-muted); }
+
+/* Dec 11, 2026 (Quinn R6-1): at phone widths the fixed SubX cat link sits under the absolute listen bar at the
+   top of the page. Put it just below the bar (bar: top 2.15rem + height about 3.6rem), level with where live
+   popechat shows it. Phones only; wider layouts keep the cat in the left rail. */
+@media (max-width: 900px) {
+  html[data-subx-shell]:has(#onetap-listen:not([hidden])) .subx-cat-link { top: 6.5rem !important; }
+}
