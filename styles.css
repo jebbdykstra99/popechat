@@ -1638,4 +1638,5 @@ body.legal-page {
    popechat shows it. Phones only; wider layouts keep the cat in the left rail. */
 @media (max-width: 900px) {
   html[data-subx-shell]:has(#onetap-listen:not([hidden])) .subx-cat-link { top: 6.5rem !important; }
+  html[data-subx-shell]:has(#onetap-listen:not([hidden])) #hamburger { top: 6.5rem !important; }
 }
