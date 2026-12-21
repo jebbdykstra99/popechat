@@ -1105,5 +1105,10 @@
   "pixel": false,
   "redditCrosspost": false,
   "imageUploads": false,
-  "accountsOpen": true
+  "accountsOpen": true,
+  "features": {
+    "following": true,
+    "notifs": true
+  },
+  "minAge": 18
 }
